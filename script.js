@@ -56,14 +56,16 @@ const AI_PROVIDERS = {
         ],
         hintHtml: 'Get a free API key from <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Google AI Studio</a>.'
     },
-    groq: {
-        name: "Groq",
-        models: [
-    { id: "openai/gpt-oss-120b", label: "GPT OSS 120B (Recommended)" },
-    { id: "llama-3.1-8b-instant", label: "Llama 3.1 8B Instant (Ultra Fast)" }
+    
+groq: {
+    name: "Groq",
+    models: [
+        { id: "openai/gpt-oss-120b", label: "GPT OSS 120B (Recommended)" },
+        { id: "openai/gpt-oss-20b", label: "GPT OSS 20B (Fast)" }
     ],
-        hintHtml: 'Get a free API key from <a href="https://console.groq.com/keys" target="_blank" rel="noopener noreferrer">Groq Console</a>.'
-    },
+    hintHtml: 'Get a free API key from <a href="https://console.groq.com/keys" target="_blank" rel="noopener noreferrer">Groq Console</a>.'
+},
+
     openrouter: {
         name: "OpenRouter",
         models: [
