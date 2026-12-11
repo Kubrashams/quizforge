@@ -3,6 +3,7 @@
 QuizForge is a student-friendly study application designed to make exam preparation easier. It helps students turn their lecture notes into practice quizzes and organize their study activities through a task management system.
 
 **Live Demo:** https://kubrashams.github.io/quizforge/
+linkedin:https://lnkd.in/p/gjrYZ6vi
 
 ---
 
